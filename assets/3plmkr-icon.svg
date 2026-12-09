@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" shape-rendering="geometricPrecision" role="img" aria-label="3PLMkr">
+  <rect width="1024" height="1024" fill="#111110"/>
+  <g transform="translate(132, 132) scale(3.8)">
+    <path d="M96.000 10.309 A8.000 8.000 0 0 1 104.000 10.309 L175.674 51.691 A8.000 8.000 0 0 1 179.674 58.619 L179.674 141.381 A8.000 8.000 0 0 1 175.674 148.309 L104.000 189.691 A8.000 8.000 0 0 1 96.000 189.691 L24.326 148.309 A8.000 8.000 0 0 1 20.326 141.381 L20.326 58.619 A8.000 8.000 0 0 1 24.326 51.691 Z" fill="#065A82"/>
+  <path d="M100 46 L146 72 L100 98 L54 72 Z" fill="#F6F3EC"/>
+  <path d="M54 78 L96 102 L96 152 L54 128 Z" fill="#F6F3EC" fill-opacity="0.88"/>
+  <path d="M146 78 L146 128 L104 152 L104 102 Z" fill="#F6F3EC" fill-opacity="0.68"/>
+  <path d="M77 59 L123 85" stroke="#065A82" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="100" cy="46" r="5" fill="#F6F3EC"/>
+  <circle cx="54" cy="128" r="5" fill="#F6F3EC"/>
+  <circle cx="146" cy="128" r="5" fill="#F6F3EC"/>
+  </g>
+</svg>

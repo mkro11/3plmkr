@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.3plmkr/mcp",
+  "title": "3PLMkr \u2014 3PL Quote Normalizer, DIM 139 & Parcel Cost Auditor",
+  "description": "Fulfillment cost math: 3PL quote normalizing, DIM weight, parcel surcharges, FBA vs 3PL, packaging.",
+  "version": "2.0.0",
+  "websiteUrl": "https://3plmkr.com",
+  "repository": {
+    "url": "https://github.com/mkro11/3plmkr",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/mkro11/3plmkr/main/assets/3plmkr-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "2048x2048"
+      ]
+    },
+    {
+      "src": "https://raw.githubusercontent.com/mkro11/3plmkr/main/assets/3plmkr-icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.3plmkr.com/mcp"
+    }
+  ]
+}
